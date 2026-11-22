@@ -17,6 +17,8 @@
     unstable.signal-desktop
     unstable.t3code
 
+    go
+
     # syncthingtray
 
     vicinae

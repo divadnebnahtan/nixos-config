@@ -9,7 +9,7 @@
 
     openDefaultPorts = true;
 
-    overrideDevices = false;
-    overrideFolders = false;
+    overrideDevices = true;
+    overrideFolders = true;
   };
 }
