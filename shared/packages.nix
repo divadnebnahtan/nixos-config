@@ -40,6 +40,8 @@
     asciiquarium
     tty-clock
 
+    ghostty.terminfo
+
     (writeShellApplication {
       name = "nix-config";
       runtimeInputs = [ bash coreutils inetutils git nix nixos-rebuild ];
