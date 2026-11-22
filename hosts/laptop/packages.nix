@@ -19,8 +19,6 @@
 
     go
 
-    # syncthingtray
-
     vicinae
   ];
 
