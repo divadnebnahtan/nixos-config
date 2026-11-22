@@ -16,6 +16,8 @@
     unstable.signal-desktop
     unstable.t3code
 
+    prismlauncher
+    qbittorrent
     # syncthingtray
   ];
 
