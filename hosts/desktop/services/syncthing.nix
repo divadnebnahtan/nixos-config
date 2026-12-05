@@ -2,10 +2,14 @@
 {
   services.syncthing = {
     enable = true;
+
     user = "nathan";
     dataDir = "/home/nathan";
-    configDir = "/home/nathan/.local/state/syncthing";
-    overrideDevices = false;
-    overrideFolders = false;
+    configDir = "/home/nathan/.config/syncthing";
+
+    openDefaultPorts = true;
+
+    overrideDevices = true;
+    overrideFolders = true;
   };
 }
