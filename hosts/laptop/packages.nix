@@ -16,10 +16,15 @@
 
     unstable.signal-desktop
     unstable.t3code
+    unstable.claude-code
 
+    nodejs_24
     go
 
     vicinae
+
+    lan-mouse
+    v4l-utils
   ];
 
   programs.nix-ld.enable = true;
