@@ -3,7 +3,7 @@
     id = "suncthan";
     label = "Sync";
     path = "/srv/syncthing/Sync";
-    devices = [ "pc" "laptop" "iphone" "pixel" ];
+    devices = [ "desktop" "laptop" "iphone" "pixel" ];
     ignorePerms = true;
   };
 
@@ -11,7 +11,7 @@
     id = "obssync";
     label = "Obsidian";
     path = "/srv/syncthing/Obsidian";
-    devices = [ "pc" "laptop" "iphone" "pixel" ];
+    devices = [ "desktop" "laptop" "iphone" "pixel" ];
     ignorePerms = true;
   };
   
@@ -19,7 +19,7 @@
     id = "musicsync";
     label = "Music";
     path = "/srv/media/music";
-    devices = [ "pc" "laptop" "iphone" "pixel" ];
+    devices = [ "desktop" "laptop" ];
     ignorePerms = true;
   };
 }
