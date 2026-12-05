@@ -12,13 +12,23 @@
     zed-editor
     ghostty
     nicotine-plus
+    prismlauncher
+    qbittorrent
 
     unstable.signal-desktop
     unstable.t3code
+    unstable.claude-code
 
-    prismlauncher
-    qbittorrent
-    # syncthingtray
+    go
+    nodejs_24
+    rustc
+    cargo
+    rustfmt
+    clippy
+    rust-analyzer
+    gcc
+
+    lan-mouse
   ];
 
   programs.nix-ld.enable = true;
