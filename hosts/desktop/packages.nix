@@ -14,6 +14,7 @@
     nicotine-plus
     prismlauncher
     qbittorrent
+    lan-mouse
 
     unstable.signal-desktop
     unstable.t3code
@@ -27,8 +28,6 @@
     clippy
     rust-analyzer
     gcc
-
-    lan-mouse
   ];
 
   programs.nix-ld.enable = true;

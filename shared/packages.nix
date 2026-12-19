@@ -9,6 +9,8 @@
     p7zip
     python3
     ffmpeg
+    gdu
+    tcpdump
 
     eza # ls alternative
     fd # find alternative
