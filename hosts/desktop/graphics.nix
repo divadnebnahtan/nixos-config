@@ -1,7 +1,6 @@
 { pkgs, ... }:
 {
   services.xserver.enable = true;
-  services.xserver.libinput.enable = true;
   services.xserver.xkb = {
     layout = "us,il";
     options = "grp:win_space_toggle";
