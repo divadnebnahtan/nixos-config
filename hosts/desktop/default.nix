@@ -8,6 +8,7 @@
   ];
 
   networking.hostName = "NathanDesktop";
+  networking.firewall.allowedTCPPorts = [ 5055 ];
 
   security.sudo.extraConfig = ''
     Defaults rootpw
