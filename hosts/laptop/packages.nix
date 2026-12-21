@@ -20,6 +20,13 @@
 
     nodejs_24
     go
+    rustc
+    cargo
+    rustfmt
+    clippy
+    rust-analyzer
+    gcc
+
 
     vicinae
 
