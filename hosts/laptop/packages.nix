@@ -13,10 +13,12 @@
     zed-editor
     ghostty
     # nicotine-plus
+    vicinae
 
     unstable.signal-desktop
     unstable.t3code
     unstable.claude-code
+    unstable.codex
 
     nodejs_24
     go
@@ -28,10 +30,10 @@
     gcc
 
 
-    vicinae
-
     lan-mouse
     v4l-utils
+
+    unstable.postgresql_19
   ];
 
   programs.nix-ld.enable = true;
