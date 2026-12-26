@@ -14,6 +14,7 @@
     ghostty
     # nicotine-plus
     vicinae
+    qbittorrent
 
     unstable.signal-desktop
     unstable.t3code
