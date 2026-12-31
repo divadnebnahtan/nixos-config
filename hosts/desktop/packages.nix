@@ -15,6 +15,10 @@ let
     };
 in
 {
+  imports = [
+    ../../shared/addons/blood.nix
+  ];
+
   # todo: qbittorrent, flameshot, cava, paprefs,
   # pc: steamtinkerlaunch, bottles, mangohud, gamemode, protonup-qt, protonup-ng (proton-ge), winetricks, gamescope, amdgpu_top
   environment.systemPackages = with pkgs; [
@@ -32,6 +36,7 @@ in
 
     (forceXWayland unstable.t3code "t3code-desktop")
     unstable.claude-code
+    unstable.codex
 
     go
     nodejs_24
@@ -41,6 +46,8 @@ in
     clippy
     rust-analyzer
     gcc
+
+    glib.bin # used by electron
   ];
 
   programs.nix-ld.enable = true;
@@ -48,4 +55,6 @@ in
   programs.obs-studio.enable = true;
   programs.zoom-us.enable = true;
   programs.localsend.enable = true;
+
+  programs.blood.developmentTools = true;
 }

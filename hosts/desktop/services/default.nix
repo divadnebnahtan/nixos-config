@@ -1,7 +1,6 @@
 { ... }:
 {
   imports = [
-    ./blood.nix
     ./postgresql.nix
     ./syncthing.nix
     ./tailscale.nix
