@@ -1,5 +1,26 @@
 {
   "nodes": {
+    "blood": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1798011870,
+        "narHash": "sha256-sVgd76BO1h2D3sYwaFvRFK1AF3lqUIpBv839hKw6oPU=",
+        "owner": "davidabram",
+        "repo": "blood",
+        "rev": "90ea075003bdb5ffe64d61f34be7df226a0d3a36",
+        "type": "github"
+      },
+      "original": {
+        "owner": "davidabram",
+        "ref": "feat/nix-flake",
+        "repo": "blood",
+        "type": "github"
+      }
+    },
     "home-manager": {
       "inputs": {
         "nixpkgs": [
@@ -71,6 +92,7 @@
     },
     "root": {
       "inputs": {
+        "blood": "blood",
         "nixpkgs": "nixpkgs",
         "nixpkgs-unstable": "nixpkgs-unstable",
         "zen-browser": "zen-browser"

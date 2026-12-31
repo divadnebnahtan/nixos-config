@@ -1,5 +1,19 @@
 { pkgs, inputs, unstable, ... }:
 
+let
+  forceXWayland = package: executable:
+    pkgs.symlinkJoin {
+      name = "${package.name}-xwayland";
+      paths = [ package ];
+      nativeBuildInputs = [ pkgs.makeWrapper ];
+
+      postBuild = ''
+        wrapProgram $out/bin/${executable} \
+          --unset NIXOS_OZONE_WL \
+          --add-flags "--ozone-platform=x11"
+      '';
+    };
+in
 {
   # todo: qbittorrent, flameshot, cava, paprefs,
   # pc: steamtinkerlaunch, bottles, mangohud, gamemode, protonup-qt, protonup-ng (proton-ge), winetricks, gamescope, amdgpu_top
@@ -7,17 +21,16 @@
     inputs.zen-browser.packages.${pkgs.stdenv.hostPlatform.system}.default
     feishin
     vlc
-    obsidian
+    (forceXWayland obsidian "obsidian")
     anki
     zed-editor
     ghostty
     nicotine-plus
     prismlauncher
     qbittorrent
-    lan-mouse
+    (forceXWayland unstable.signal-desktop "signal-desktop")
 
-    unstable.signal-desktop
-    unstable.t3code
+    (forceXWayland unstable.t3code "t3code-desktop")
     unstable.claude-code
 
     go

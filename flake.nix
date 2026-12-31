@@ -9,6 +9,11 @@
 
     zen-browser.url = "github:0xc000022070/zen-browser-flake";
 
+    blood = {
+      url = "github:davidabram/blood/feat/nix-flake";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
+
   };
 
   outputs = inputs@{ nixpkgs, ... }:
